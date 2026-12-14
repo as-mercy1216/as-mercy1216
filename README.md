@@ -34,13 +34,7 @@ I'm currently developing my skills in web development, backend engineering, and 
   <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 </p>
 
-### 🚀 Featured Projects
-- **[Personal Portfolio](https://github.com/as-mercy1216/website)
-     A personal website showcasing my background, skills, and projects.
-- [Harar Jugol Website](https://github.com/your-username/harar--website)
-  -   A website showcasing Harar's history, culture, and attractions.
-- **[Felege Yordanos Sunday School Website**](https://github.com/your-username/sunday)
-- A website project designed to share educational and organizational information.
+
 
 ### 📊 My Development Journey
 
