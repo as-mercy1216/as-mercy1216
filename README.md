@@ -16,23 +16,23 @@ I'm currently developing my skills in web development, backend engineering, and 
 - 🛠️ Exploring Git, GitHub, Docker, and software development workflows
 - 🎯 Focused on continuous learning and building real-world projects
 
----
+## 💻 Languages & Technologies
 
-### 💻 Technologies & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php" />
+</p>
 
-**Languages & Web Technologies**
+## 🗄️ Databases
 
-HTML · CSS · JavaScript · PHP · SQL
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</p>
 
-**Databases**
+## 🛠️ Tools & Platforms
 
-MySQL · PostgreSQL
-
-**Tools**
-
-Git · GitHub · VS Code · Docker
-
----
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
+</p>
 
 ### 🚀 Featured Projects
 - **[Personal Portfolio](https://github.com/as-mercy1216/website)
